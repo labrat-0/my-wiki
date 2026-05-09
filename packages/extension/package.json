@@ -7,11 +7,13 @@
     "dev": "vite",
     "build": "vite build",
     "build:firefox": "MW_TARGET=firefox vite build",
+    "pack:firefox": "MW_TARGET=firefox vite build && node scripts/pack-xpi.mjs",
     "typecheck": "svelte-check --tsconfig ./tsconfig.json",
-    "clean": "rm -rf dist .vite"
+    "clean": "rm -rf dist dist-firefox dist-xpi .vite"
   },
   "dependencies": {
     "@my-wiki/core": "workspace:*",
+    "jszip": "^3.10.1",
     "svelte": "^5.1.9"
   },
   "devDependencies": {
