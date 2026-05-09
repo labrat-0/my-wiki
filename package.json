@@ -1,0 +1,24 @@
+{
+  "name": "my-wiki",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-first knowledge ingestion: browser extension + PWA. Drop links, files, images, videos — auto-tag, auto-organize, fully offline.",
+  "type": "module",
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev:extension": "pnpm --filter @my-wiki/extension dev",
+    "dev:pwa": "pnpm --filter @my-wiki/pwa dev",
+    "dev:core": "pnpm --filter @my-wiki/core dev",
+    "typecheck": "pnpm -r typecheck",
+    "clean": "pnpm -r clean"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "@types/node": "^22.9.0"
+  },
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=9"
+  },
+  "packageManager": "pnpm@9.12.0"
+}

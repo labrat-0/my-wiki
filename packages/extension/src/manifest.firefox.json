@@ -1,0 +1,48 @@
+{
+  "manifest_version": 3,
+  "name": "my-wiki",
+  "version": "0.1.0",
+  "description": "Personal knowledge ingestion. Drop links, files, images, videos — auto-tagged, auto-organized, fully local.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "my-wiki@ratlabs.tech",
+      "strict_min_version": "121.0"
+    }
+  },
+  "action": {
+    "default_popup": "src/popup/popup.html",
+    "default_title": "my-wiki — capture",
+    "default_icon": {
+      "16": "src/assets/icons/icon-16.png",
+      "32": "src/assets/icons/icon-32.png",
+      "48": "src/assets/icons/icon-48.png",
+      "128": "src/assets/icons/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "src/assets/icons/icon-16.png",
+    "32": "src/assets/icons/icon-32.png",
+    "48": "src/assets/icons/icon-48.png",
+    "128": "src/assets/icons/icon-128.png"
+  },
+  "sidebar_action": {
+    "default_panel": "src/sidepanel/sidepanel.html",
+    "default_title": "my-wiki",
+    "default_icon": {
+      "32": "src/assets/icons/icon-32.png"
+    }
+  },
+  "background": {
+    "scripts": ["src/background/sw.ts"],
+    "type": "module"
+  },
+  "permissions": ["storage", "activeTab", "contextMenus", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["src/content/grabber.ts"],
+      "run_at": "document_idle"
+    }
+  ]
+}
