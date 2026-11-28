@@ -1,10 +1,10 @@
 <div align="center">
 
-<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/my-wiki/main/.github/ratlabs-banner.svg" alt="RatLabs · my-wiki" width="100%"></a>
+<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/my-wiki/main/.github/ratlabs-banner.svg?v=202611281514" alt="RatLabs · my-wiki" width="100%"></a>
 
-![typescript](https://img.shields.io/badge/typescript-extension-39d353?style=for-the-badge&labelColor=000000&color=0b130c&logo=typescript&logoColor=39d353)
-![wiki](https://img.shields.io/badge/wiki-on_the_go-39d353?style=for-the-badge&labelColor=000000&color=0b130c)
-[![ratlabs](https://img.shields.io/badge/ratlabs-lab-39d353?style=for-the-badge&labelColor=000000&color=0b130c)](https://ratlabs.tech)
+![typescript](https://img.shields.io/badge/typescript-extension-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b&logo=typescript&logoColor=7aa2f7)
+![wiki](https://img.shields.io/badge/wiki-on_the_go-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b)
+[![ratlabs](https://img.shields.io/badge/ratlabs-lab-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b)](https://ratlabs.tech)
 
 </div>
 
@@ -174,7 +174,7 @@ MIT, do whatever, just don't blame me when your IndexedDB fills up.
 
 <div align="center">
 
-<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/my-wiki/main/.github/ratlabs-footer.svg" alt="If anyone can show me I am wrong, I will gladly change. Marcus Aurelius" width="100%"></a>
+<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/my-wiki/main/.github/ratlabs-footer.svg?v=202611281514" alt="If anyone can show me I am wrong, I will gladly change. Marcus Aurelius" width="100%"></a>
 
 <sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
 
