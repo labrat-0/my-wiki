@@ -1,3 +1,13 @@
+<div align="center">
+
+<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/my-wiki/main/.github/ratlabs-banner.svg" alt="RatLabs · my-wiki" width="100%"></a>
+
+![typescript](https://img.shields.io/badge/typescript-extension-39d353?style=for-the-badge&labelColor=000000&color=0b130c&logo=typescript&logoColor=39d353)
+![wiki](https://img.shields.io/badge/wiki-on_the_go-39d353?style=for-the-badge&labelColor=000000&color=0b130c)
+[![ratlabs](https://img.shields.io/badge/ratlabs-lab-39d353?style=for-the-badge&labelColor=000000&color=0b130c)](https://ratlabs.tech)
+
+</div>
+
 <p align="center">
   <img src=".github/assets/logo.png" alt="my-wiki" width="180" />
 </p>
@@ -5,7 +15,7 @@
 <h1 align="center">my-wiki</h1>
 
 <p align="center">
-  <strong>Your personal knowledge vault — in your browser, on your phone, fully local.</strong>
+  <strong>Your personal knowledge vault, in your browser, on your phone, fully local.</strong>
 </p>
 
 <p align="center">
@@ -29,7 +39,7 @@
 
 It runs the article through Mozilla Readability, parses files (PDF, DOCX, PPTX, XLSX, CSV, MD), auto-tags everything, indexes it for instant search, and gives you a wiki home page that grows with you.
 
-Inspired by Andrej Karpathy's [wiki-llm](https://github.com/karpathy/wikipedia-llm) pattern: pre-compute the structured wiki **once on ingest**, instead of re-deriving it on every query. The lighter, browser-native sibling of [`RatVault`](https://github.com/labrat-0/RatVault) — same idea, no Python backend, no LAN setup, no Termux.
+Inspired by Andrej Karpathy's [wiki-llm](https://github.com/karpathy/wikipedia-llm) pattern: pre-compute the structured wiki **once on ingest**, instead of re-deriving it on every query. The lighter, browser-native sibling of [`RatVault`](https://github.com/labrat-0/RatVault), same idea, no Python backend, no LAN setup, no Termux.
 
 ---
 
@@ -38,9 +48,9 @@ Inspired by Andrej Karpathy's [wiki-llm](https://github.com/karpathy/wikipedia-l
 - **Mobile-first.** Saves on your phone with one tap via the system share sheet.
 - **Local-only.** Everything lives in IndexedDB. Your data does not leave the device.
 - **Zero infrastructure.** No server. No account. No vendor lock-in.
-- **Smart by default.** Rules-tier auto-tagging works out of the box — domain clustering, keyword extraction, file-type detection.
+- **Smart by default.** Rules-tier auto-tagging works out of the box, domain clustering, keyword extraction, file-type detection.
 - **Smarter when you want.** Plug in an Ollama / OpenAI / Anthropic key for richer summaries, entity extraction, and cross-linking.
-- **Browser-native.** Lives where you read — popup for capture, side panel for browsing, PWA for the full experience.
+- **Browser-native.** Lives where you read, popup for capture, side panel for browsing, PWA for the full experience.
 
 ---
 
@@ -67,18 +77,18 @@ All files are stored locally. Your phone, your data.
 
 Two tiers, both running on the same `core` engine:
 
-**Rules tier** — always on, no config:
+**Rules tier**: always on, no config:
 - Domain clustering (`youtube.com` → `video`, `arxiv.org` → `research`, `github.com` → `code`)
 - File-type tagging (`type:pdf`, `type:image`, `type:article`)
 - Keyword extraction from title + body
 
-**LLM tier** — optional, opt-in via Settings → bring your own key:
+**LLM tier**: optional, opt-in via Settings → bring your own key:
 - Provider: **Ollama** (local), **OpenAI**, or **Anthropic**
 - Generates 1–2 sentence summaries
 - Pulls richer topical tags
 - Will power chat search in v1.1
 
-Auto-reindex fires on every save — your wiki home and search index update instantly.
+Auto-reindex fires on every save, your wiki home and search index update instantly.
 
 ---
 
@@ -89,8 +99,8 @@ my-wiki/
 ├── packages/
 │   ├── core/          ← Storage (Dexie), Ingest (Readability/pdf.js/mammoth/...),
 │   │                    Tagging (rules + llm), Search (MiniSearch), Reindex, theme
-│   ├── extension/     ← Chrome MV3 + Firefox MV3 — popup, side panel, background SW
-│   └── pwa/           ← Mobile-first SPA — Home, Add, Entry, Search, Settings
+│   ├── extension/     ← Chrome MV3 + Firefox MV3, popup, side panel, background SW
+│   └── pwa/           ← Mobile-first SPA, Home, Add, Entry, Search, Settings
 └── pnpm-workspace.yaml
 ```
 
@@ -105,7 +115,7 @@ Requires Node ≥ 20 and pnpm ≥ 9.
 ```bash
 pnpm install
 
-pnpm dev:pwa              # http://localhost:5173 — open on phone over LAN
+pnpm dev:pwa              # http://localhost:5173, open on phone over LAN
 pnpm dev:extension        # builds to packages/extension/dist
 pnpm build                # build all packages
 pnpm typecheck            # type-check the workspace
@@ -125,37 +135,47 @@ pnpm typecheck            # type-check the workspace
 
 ### Install the PWA on your phone
 
-1. `pnpm dev:pwa` — note the LAN URL (`http://<your-lan-ip>:5173`)
+1. `pnpm dev:pwa`, note the LAN URL (`http://<your-lan-ip>:5173`)
 2. Open it on your phone's browser
 3. Browser menu → **Install** / **Add to Home Screen**
-4. The Web Share Target API is wired — share any link from any app to **my-wiki**
+4. The Web Share Target API is wired, share any link from any app to **my-wiki**
 
 ---
 
 ## Project status
 
-**v1 — in progress.** Capture, ingest, tag, store, text search, wiki home, auto-reindex.
-**v1.1** — chat search across the whole vault using your LLM key.
-**v1.2** — image OCR, video transcription.
+**v1, in progress.** Capture, ingest, tag, store, text search, wiki home, auto-reindex.
+**v1.1**: chat search across the whole vault using your LLM key.
+**v1.2**: image OCR, video transcription.
 
 ---
 
 ## More from labrat
 
-- 🌐 **[ratlabs.tech](https://ratlabs.tech)** — the lab. Tools, scrapers, products built in public.
-- 📦 **[RatVault](https://github.com/labrat-0/RatVault)** — the heavyweight knowledge wiki this distills from.
-- 🔗 **[LinkNest](https://ratlabs.tech)** · **[QRNest](https://ratlabs.tech)** · **[ScanNest](https://ratlabs.tech)** — sister extensions in the Nest family.
-- 💊 **[RxRadar](https://ratlabs.tech/rxradar)** — semantic search across US healthcare data.
-- 🐦 **[@shiftmick](https://x.com/shiftmick)** — building the weird stuff in public.
+- 🌐 **[ratlabs.tech](https://ratlabs.tech)**: the lab. Tools, scrapers, products built in public.
+- 📦 **[RatVault](https://github.com/labrat-0/RatVault)**: the heavyweight knowledge wiki this distills from.
+- 🔗 **[LinkNest](https://ratlabs.tech)** · **[QRNest](https://ratlabs.tech)** · **[ScanNest](https://ratlabs.tech)**: sister extensions in the Nest family.
+- 💊 **[RxRadar](https://ratlabs.tech/rxradar)**: semantic search across US healthcare data.
+- 🐦 **[@shiftmick](https://x.com/shiftmick)**: building the weird stuff in public.
 
 ---
 
 ## License
 
-MIT — do whatever, just don't blame me when your IndexedDB fills up.
+MIT, do whatever, just don't blame me when your IndexedDB fills up.
 
 ---
 
 <p align="center">
   <sub>built with coffee by <a href="https://ratlabs.tech"><strong>labrat</strong></a> · <a href="https://ratlabs.tech">ratlabs.tech</a></sub>
 </p>
+
+---
+
+<div align="center">
+
+<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/my-wiki/main/.github/ratlabs-footer.svg" alt="If anyone can show me I am wrong, I will gladly change. Marcus Aurelius" width="100%"></a>
+
+<sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
+
+</div>
